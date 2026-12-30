@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+.vitest/
+*.local
+.DS_Store
+coverage/
+.venv/
+__MACOSX/
+.github/modernize/
