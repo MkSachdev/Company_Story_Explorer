@@ -70,24 +70,6 @@ The bundled sample loads immediately. The **Inspect your own filings JSON** pane
 
 The ledger renders incrementally (30 rows at a time) so long valid inputs do not create an unbounded page. Uploads are session-only; **Restore sample** returns to the bundled data.
 
-## Deploy to GitHub Pages
-
-1. Create a **public** GitHub repository and push this folder's contents to `main`.
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment → Source**, choose **GitHub Actions**.
-4. Push/trigger `.github/workflows/deploy.yml`. It runs `npm ci`, tests, lint and build with Node from `.nvmrc`, then uploads `dist` and deploys through the `github-pages` environment.
-5. Open the Pages URL and verify it without signing in.
-
-The Vite `base` is `./`, so the single-page build works at both a user-site root and a project-site `/repository/` path. There is no client-side router requiring a rewrite rule.
-
-## Submission checklist (important)
-
-The assignment also requires artifacts that code cannot generate honestly for you:
-
-- **Full AI chats:** export the real, unedited conversations as Markdown into `ai-chats/`. Check that each file contains your own messages in full. Do not use a generated summary as a chat transcript.
-- **Video:** record an unscripted, camera-on walkthrough of about five minutes. Use a few bullet points, not an AI-written script. Trace one filing (for example S1239) from raw JSON to the flagged estimate, explain decisions/trade-offs, and show a real AI mistake and fix.
-- **Submission:** live public link, public repository, genuine `ai-chats/*.md` exports, and the video, before **Thursday 31 December 2026 at 23:59 IST**.
-
 ## Known limitations / decisions
 
 - This is intentionally a single-company static story, not a multi-company MCA search product.
