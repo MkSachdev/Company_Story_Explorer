@@ -77,3 +77,8 @@ The ledger renders incrementally (30 rows at a time) so long valid inputs do not
 - Missing rows describe the supplied dataset, not proof that a company failed to file.
 - The late-filing and loan rules avoid legal conclusions without original due dates, extensions, event dates, or documents.
 - Next.js/Vercel, Recharts/D3, Tailwind, a backend, and runtime AI were considered and rejected as unnecessary moving parts for this task.
+
+## Live Demo
+
+Check out the deployed project here:
+https://mksachdev.github.io/Company_Story_Explorer/
